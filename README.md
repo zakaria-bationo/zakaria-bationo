@@ -1,14 +1,14 @@
-<div align="center">
+<p align="center">
+  <img src="./banner.png" width="100%" alt="Zakaria Bationo - Quantitative Finance"/>
+</p>
 
-# Zakaria Bationo
+<p align="center">
+  <b>Applied Mathematics • Quantitative Finance • Risk Modeling</b>
+</p>
 
-### Quantitative Finance | Applied Mathematics | Risk Modeling
-
-*Exploring financial markets through mathematics, computational methods and data-driven research.*
-
-🇫🇷 France
-
-</div>
+<p align="center">
+  CY Cergy Paris Université | Crédit Agricole Assurances
+</p>
 
 ---
 
