@@ -43,7 +43,7 @@ and financial interpretation.
 |---|---|
 | MSc — Applied Mathematics for Financial Engineering | CY Cergy Paris Université |
 | BSc — Fundamental and Applied Mathematics | Université Paris Cité |
-| Scientific Preparatory Classes | Mathematics & Physics |
+| Scientific Preparatory Classes (Mathematics & Physics) | ESTEM |
 
 ## Professional Experience
 
